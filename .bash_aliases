@@ -1,4 +1,4 @@
-alias jk="~/.config/tmux/scripts/open-project.sh"
+alias jk="~/dotfiles/scripts/open-project.sh"
 
 # Modern directory navigation and listings.
 if command -v eza >/dev/null 2>&1; then

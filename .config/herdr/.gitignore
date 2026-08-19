@@ -1,0 +1,5 @@
+# Runtime files — not for version control
+*.sock
+*.log
+session.json
+.plugins.lock

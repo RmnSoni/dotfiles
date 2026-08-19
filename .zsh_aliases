@@ -1,4 +1,4 @@
-alias jk="~/.config/tmux/scripts/open-project.sh"
+alias jk="~/dotfiles/scripts/open-project.sh"
 
 alias sts="ssh -i ~/ia/keys/ia_admin.pem ia_admin@52.197.181.101"
 alias sls="ssh -i ~/ia/keys/ia_admin.pem ia_admin@54.250.128.150"

@@ -1,0 +1,17 @@
+[theme]
+name = "dracula"
+auto_switch = false
+
+[ui.toast]
+delivery = "herdr"
+
+[ui]
+show_agent_labels_on_pane_borders = true
+
+[[keys.command]]
+key = "prefix+space"
+type = "popup"
+command = "bash ~/dotfiles/scripts/open-project.sh"
+description = "Open project"
+width = "50%"
+height = "50%"
